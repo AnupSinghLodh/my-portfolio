@@ -54,3 +54,17 @@ describe("reduced motion", () => {
     expect(heading.querySelector('[aria-hidden="true"]')).toBeNull();
   });
 });
+
+const { default: ChatDemo } = await import("../components/ui/ChatDemo");
+
+describe("reduced motion chat demo", () => {
+  it("shows the whole transcript at once instead of looping", () => {
+    const lines = [
+      { from: "customer", text: "Hello" },
+      { from: "bot", text: "Hi there" },
+    ] as const;
+    const { container } = render(<ChatDemo lines={lines} />);
+    expect(container).toHaveTextContent("Hello");
+    expect(container).toHaveTextContent("Hi there");
+  });
+});

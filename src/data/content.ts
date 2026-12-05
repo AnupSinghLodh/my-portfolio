@@ -35,7 +35,7 @@ export const hero = {
 export const heroStats: Stat[] = [
   { value: 7.63, label: "CSE CGPA" },
   { value: 97.2, suffix: "%", label: "Class XII score" },
-  { value: 3, label: "Featured projects" },
+  { value: 4, label: "Featured projects" },
 ];
 
 export const about = {
@@ -60,19 +60,19 @@ const solarSquareRole: Role = {
   bullets: [
     {
       title: "Nakama chat platform",
-      body: "Working on Nakama, SolarSquare's customer chat platform: a ground-up rebuild of the conversation engine on Node.js, Express, PostgreSQL (Prisma), and Socket.IO, with an embeddable chat widget and an admin console.",
+      body: "Building Nakama, a real-time customer conversation platform: a chat engine, an embeddable web widget, and an admin console, built on Node.js, Express, PostgreSQL (Prisma), and Socket.IO.",
     },
     {
-      title: "Google sign-in & access control",
-      body: "Migrated authentication to Google-only sign-in with tenant-specific domain restrictions, and strengthened session management, access control, and first-party origin checks.",
+      title: "Secure sign-in & access",
+      body: "Worked on single sign-on, session handling, and role-based access so every team member reaches exactly the parts of the platform they need.",
     },
     {
-      title: "Conversational dialogue flows",
-      body: "Built dialogue-flow previews and a \"set property\" step that lets conversations store and reuse customer-specific data, plus handoff and resolve actions for support agents.",
+      title: "Conversational bot flows",
+      body: "Built features for designing and previewing bot conversation flows that remember customer details and hand off smoothly to human support agents.",
     },
     {
       title: "Admin console & agent tools",
-      body: "Built React and TypeScript screens for managing dialogue flows across bots, structured logging and theming in the admin console, and supervisor floor management in the agent UI.",
+      body: "Built React and TypeScript screens for the admin console and agent workspace, along with logging and theming improvements across the product.",
     },
   ],
 };
@@ -108,8 +108,31 @@ export const experience = {
 };
 
 export const projectsSection = {
-  title: "Selected work from full-stack and frontend builds.",
+  title: "Selected work, from production platforms to personal builds.",
 };
+
+export const nakamaShowcase = {
+  eyebrow: "Featured · SolarSquare",
+  title: "Nakama",
+  tagline: "Real-time customer conversation platform",
+  summary:
+    "A ground-up rebuild of a customer chat platform: live messaging, bot-driven conversations that hand off to human agents, and the consoles teams use to run it all.",
+  features: [
+    { title: "Real-time messaging", body: "Live conversations between customers, bots, and agents over WebSockets." },
+    { title: "Embeddable chat widget", body: "A lightweight widget that drops into any website." },
+    { title: "Visual bot flows", body: "Design and preview conversation flows that remember customer details." },
+    { title: "Agent & admin consoles", body: "Workspaces for support teams to manage chats, bots, and settings." },
+  ],
+  tags: ["Node.js", "Express", "PostgreSQL", "Prisma", "Socket.IO", "React", "TypeScript"],
+  demo: [
+    { from: "customer", text: "Hi! I need some help with my order." },
+    { from: "bot", text: "Happy to help! Could you share your order number?" },
+    { from: "customer", text: "Sure, it's #48213." },
+    { from: "bot", text: "Thanks! Connecting you with a support specialist…" },
+    { from: "system", text: "An agent joined the conversation" },
+    { from: "agent", text: "Hi there! I've got your order details right here." },
+  ],
+} as const;
 
 export const projects: Project[] = [
   {
@@ -132,6 +155,16 @@ export const projects: Project[] = [
     period: "Apr 2026",
     summary: "Web calculator supporting arithmetic and advanced mathematical operations through a responsive interface.",
     tags: ["HTML", "CSS", "JavaScript", "DOM"],
+    href: "https://scientific-calculator83.netlify.app/",
+  },
+  {
+    id: "04",
+    title: "The StudyBox",
+    period: "Jun 2026",
+    summary:
+      "Stationery storefront with instant search suggestions, product compare, quick view, a smart cart with promo codes, multi-step checkout with order tracking, dark mode, and fly-to-cart motion.",
+    tags: ["React", "TypeScript", "Vite", "Motion", "Vitest"],
+    href: "https://thestudybox.netlify.app/#catalog",
   },
 ];
 

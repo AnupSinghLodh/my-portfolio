@@ -16,8 +16,8 @@ describe("content", () => {
     });
     expect(solarSquare.bullets.map((bullet) => bullet.title)).toEqual([
       "Nakama chat platform",
-      "Google sign-in & access control",
-      "Conversational dialogue flows",
+      "Secure sign-in & access",
+      "Conversational bot flows",
       "Admin console & agent tools",
     ]);
     const titles = ixigo.bullets.map((bullet) => bullet.title);
@@ -62,5 +62,13 @@ describe("content", () => {
     const items = (title: string) => skillGroups.find((group) => group.title === title)?.items;
     expect(items("Databases")).toEqual(expect.arrayContaining(["PostgreSQL", "Prisma"]));
     expect(items("Frameworks & Libraries")).toContain("Socket.IO");
+  });
+});
+
+describe("project links", () => {
+  it("links the calculator and StudyBox live demos", () => {
+    const href = (title: string) => projects.find((project) => project.title === title)?.href;
+    expect(href("Scientific Calculator")).toBe("https://scientific-calculator83.netlify.app/");
+    expect(href("The StudyBox")).toBe("https://thestudybox.netlify.app/#catalog");
   });
 });
